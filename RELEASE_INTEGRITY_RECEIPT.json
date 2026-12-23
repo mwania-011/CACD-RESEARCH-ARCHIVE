@@ -1,0 +1,31 @@
+{
+  "status": "PASS_SOURCE_AND_REMOTE_ZIP_SHA256_MATCH",
+  "scope": "Whole ZIP digest equality; author-reported server sha256sum compared against authenticated GitHub release metadata. No independent download or per-member rehash of the remote binary in this step.",
+  "repository": "mwania-011/CACD-RESEARCH-ARCHIVE",
+  "visibility": "private",
+  "release": {
+    "tag": "archive-v1.0.0",
+    "url": "https://github.com/mwania-011/CACD-RESEARCH-ARCHIVE/releases/tag/archive-v1.0.0",
+    "published_at": "2026-12-23T02:31:14Z"
+  },
+  "asset": {
+    "name": "CACD_FULL_EVIDENCE_PRIVATE_V1.zip",
+    "size": 387459509,
+    "state": "uploaded",
+    "digest": "sha256:7c2e21dce3f49306d67bd119b61bef911030fe77e3c31c370f4f9d6af44ce161",
+    "url": "https://github.com/mwania-011/CACD-RESEARCH-ARCHIVE/releases/download/archive-v1.0.0/CACD_FULL_EVIDENCE_PRIVATE_V1.zip",
+    "id": 925276864
+  },
+  "source_zip": {
+    "path": "/workspace/CACD_FULL_EVIDENCE_PRIVATE_V1.zip",
+    "sha256": "7c2e21dce3f49306d67bd119b61bef911030fe77e3c31c370f4f9d6af44ce161",
+    "source": "author terminal output"
+  },
+  "author_reported_zip_integrity": "PASS (all seven ZIP members passed testzip prior to upload)",
+  "frozen_totals": {
+    "comparative": 6720000,
+    "policy_release": 5756000,
+    "total": 12476000
+  },
+  "new_generations": 0
+}
