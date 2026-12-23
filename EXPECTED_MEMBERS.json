@@ -1,0 +1,30 @@
+{
+  "BUILD_SUMMARY.json": {
+    "bytes": 1297,
+    "sha256": "19b9189f8d7b823148801379db231d90798567b7ec4a6fbb11e77185f966dc6a"
+  },
+  "ARCHIVE_MANIFEST.json": {
+    "bytes": 107519,
+    "sha256": "4e7a4021131476ceaeecc8cdda030c1f1927788ec9b28660583eb93c9f3913ef"
+  },
+  "SHA256SUMS": {
+    "bytes": 508,
+    "sha256": "a1d91d9ea9712fdafd92b006e635f49c5792e7a6e1b863d7455c402881b8bb36"
+  },
+  "README.md": {
+    "bytes": 4670,
+    "sha256": "5b08f237dc41fc96420e06e545cf62433034546258887caf49b3e9d254b215da"
+  },
+  "CACD_CORE_V1.tar.gz": {
+    "bytes": 8409208,
+    "sha256": "46db2df5a90e77c831f73b8f4d2c8f3b491dfe58a35ca14cffab1e75e45021e9"
+  },
+  "CACD_RAW_V1.tar.gz": {
+    "bytes": 337882035,
+    "sha256": "949c25fcc6474913334f8e20b7c8cac6b71ec777e80919502407056772ec70db"
+  },
+  "CACD_REVIEW_V1.tar.gz": {
+    "bytes": 41053486,
+    "sha256": "9541afd5fac5f7925fa7acc1f31cf49ecef5338fcadbfa98b72f1d87b0be92e7"
+  }
+}
